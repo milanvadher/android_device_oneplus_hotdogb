@@ -11,4 +11,8 @@
     <!-- The radius of the enrollment progress bar, in dp -->
     <integer name="config_udfpsEnrollProgressBar" translatable="false">107</integer>
 
+    <!-- Show the skip action as side text: the sensor sits low on the screen, so the
+         footer button would cover it during enrollment. -->
+    <bool name="config_useLegacyUdfpsUi" translatable="false">true</bool>
+
 </resources>
