@@ -1,6 +1,14 @@
 [
   {
-    "repository": "milanvadher/android_device_oneplus_sm8150-common", "branch": "seventeen-qpr2", "remote": "github",
+    "repository": "milanvadher/android_device_oneplus_sm8150-common",
+    "branch": "seventeen-qpr2",
+    "remote": "github",
     "target_path": "device/oneplus/sm8150-common"
+  },
+  {
+    "repository": "TheMuppets/proprietary_vendor_oneplus_hotdogb",
+    "branch": "lineage-24.0",
+    "remote": "github",
+    "target_path": "vendor/oneplus/hotdogb"
   }
 ]
