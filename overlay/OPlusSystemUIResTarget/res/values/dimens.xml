@@ -21,6 +21,13 @@
     <!-- Margin on the left side of the carrier text on Keyguard -->
     <dimen name="keyguard_carrier_text_margin">70px</dimen>
 
+    <!-- Lock screen indication text (charging, hints, fingerprint messages): the
+         fingerprint icon ends at 2258px and the gesture bar starts at 2363px. Keep the
+         text box only as tall as its text and 50px from the bottom, so one or two lines
+         fit between the icon and the gesture bar. -->
+    <dimen name="keyguard_indication_margin_bottom">50px</dimen>
+    <dimen name="keyguard_indication_text_min_height">0px</dimen>
+
     <!-- Location on the screen of the center of the physical power button. -->
     <dimen name="physical_power_button_center_screen_location_y">937px</dimen>
 
